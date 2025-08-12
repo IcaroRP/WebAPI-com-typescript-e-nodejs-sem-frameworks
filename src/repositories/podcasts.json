@@ -1,0 +1,26 @@
+[
+    {
+        "podcastName": "flow",
+        "episode": "MONARK - Flow #666",
+        "videoId":"8A5Ls3wuqmU",
+        "category": ["doença", "drogas"]
+        },
+    {
+        "podcastName": "flow",
+        "episode": "CBUM - Flow #319",
+        "videoId":"pQSuQmUfS30",
+        "category": ["saude", "bodybuilder"]
+    },
+    {
+        "podcastName": "flow",
+        "episode": "DOUTOR RENATO - Flow #333",
+        "videoId":"dIdIMoco",
+        "category": ["tortura", "velho"]
+    },
+    {
+        "podcastName": "venus",
+        "episode": "EDUARDO BOLSONARO - Venus #666",
+        "videoId":"Lol",
+        "category": ["tortura", "loucura"]
+    }
+]
